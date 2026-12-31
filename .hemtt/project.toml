@@ -1,0 +1,25 @@
+name = "Cruel Seas - Italy, Uniforms"
+mainprefix = "z"
+prefix = "crs"
+
+[version]
+major = 0
+minor = 6
+patch = 0
+git_hash = 0
+
+[files]
+include = [
+    "CREDITS.txt",
+    "READ ME.txt",
+    "icons/**",
+]
+
+[lints.config.required_addons]
+options.ignore = [
+    "crs_it_escort",
+    "crs_it_fairmile",
+    "crs_it_mas",
+    "crs_it_mz",
+    "crs_it_views",
+]

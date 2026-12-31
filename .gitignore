@@ -1,0 +1,21 @@
+# HEMTT build artifacts
+.hemttout/
+releases/
+
+# Built PBOs and signing keys
+*.pbo
+*.bisign
+*.bikey
+*.biprivatekey
+
+# Arma 3 Tools / Mikero temp files
+*.log
+*.rpt
+*.bin
+texHeaders.bin
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

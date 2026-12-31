@@ -1,0 +1,51 @@
+CRUEL SEAS - ITALY, UNIFORMS 0.6.0, for Cruel Seas - Italy 0.6.0, 30 December 2026
+
+This replaces every older @CruelSeas_Italy_Uniforms. Since 0.4.4 only the crews of the twelve new vessels were added.
+
+WHAT HAS CHANGED SINCE 0.4.1
+Collars ........... every stand collar has an inner wall, the sailors' collar a lining at the nape, and hems, cuffs, coat skirts and vest edges
+                    are lined wherever one could look through them.
+Shoulder ranks .... new solid boards on the sahariana, alike left and right; clean shoulder straps on the San Marco officer.
+Sewn-on pieces .... pockets, flaps, plackets and the sailors' lanyard are now real shapes standing on the cloth, with stitching and buttons.
+Cloth ............. every jacket, blouse, jersey, coat and pair of trousers has been worked over: the coarse zigzag weave is gone, wool looks like
+                    wool and drill like drill, with a fine thread close up. Sheen is set per stuff: matt cloth, wet oilskin, patent leather, metal.
+Badges ............ struck metal stars (gladii in a wreath for the RSI), ribbed silk ribbon bars.
+Caps, vests ....... own shadows, linings and closed brims; cleaner cloth, gold lace and leather.
+Beret ............. made anew as one soft shape with a leather edge, standing over the left temple and falling to the right. The old one had a
+                    loose lid sunk in a raised rim. The badge stays on the left.
+Shadows of hats ... every cap, hat and beret casts and receives the shadow of its own shape. Until 0.4.1 they all carried the shadow of an army
+                    side cap, which left dark patches on the cloth. The divers' mask had the same fault and has its own shadow now.
+Trousers .......... the officers' blue trousers match the jacket.
+Arsenal pictures .. 169 of 176 drawn afresh; the other seven show items made by JM, which are as they were.
+All class names are the same, so saved missions keep their men.
+
+INSTALL
+1. Delete the old folder @CruelSeas_Italy_Uniforms, then unpack this zip in its place, beside the other Cruel Seas folders.
+2. Do not load an older separate @RM_ita as well. The same mod is inside this folder.
+3. Load it with @CruelSeas 0.5.3 or later, @CruelSeas_Italy, CBA_A3, JM's Second Assault, Alternative History Armoury, Mastiff Armoury Core and
+   Spearhead 1944. The uniforms mod needs all of these.
+
+WITHOUT THEM
+Leave this folder unticked, and the boats load as before with their plain sailors. If you tick it while one of those mods is missing, Arma will
+report the missing addon at the start.
+
+WHO STANDS WHERE (sea dress with life jacket, on all 50 Italian vessels)
+  helm ................................. timoniere
+  commander ............................ comandante, with binoculars
+  guns of 76 mm and more ............... capo pezzo
+  other guns, trainers, elevating men .. cannoniere
+  loaders .............................. marinaio
+  look-outs ............................ segnalatore, with binoculars
+  searchlight .......................... nocchiere
+  depth charges (Fairmiles) ............ silurista
+The German lighters keep their plain sailors. The choice of man for each place is ours and does not come from a manning table.
+A mission saved with these crews needs the uniforms mod from then on. Vessels already standing in a saved mission keep the men they had.
+
+NOT YET SEEN IN ARMA IN THIS VERSION. PLEASE LOOK AT
+1. A sailor, an officer in blue and one in white from above and behind: can you still see through a collar, a cuff or a hem?
+2. A colonial officer (sahariana): do the boards sit well on both shoulders, also with the arms raised to aim?
+3. Caps, hats and the beret in low sun: is the cloth free of dark patches, and does the cap still throw a shadow on the face?
+4. The same men at a distance: does anything jump or vanish as you walk away?
+5. A pocket, a button and the lanyard from a metre away: do they sit on the cloth, also when the man crouches, turns or aims?
+6. The cloth close up: is the thread too strong, too weak or right, and is anything too shiny?
+7. Does the game start without an error naming RM_ita?

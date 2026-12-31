@@ -1,0 +1,9 @@
+name = "Cruel Seas - Italy, Uniforms";
+author = "Samuel";
+tooltip = "Cruel Seas - Italy, Uniforms";
+overview = "The men of the Regia Marina, and the crews of the Italian boats of Cruel Seas. Needs Cruel Seas 0.5.3 or later, Cruel Seas - Italy, JM's Second Assault, Alternative History Armoury, Mastiff Armoury Core, Spearhead 1944 and CBA_A3.";
+logo = "icons\crs_logo_ca.paa";
+logoOver = "icons\crs_logo_over_ca.paa";
+logoSmall = "icons\crs_logo_small_ca.paa";
+picture = "icons\crs_picture_co.paa";
+dlcColor[] = {0.65,0.16,0.12,1};
