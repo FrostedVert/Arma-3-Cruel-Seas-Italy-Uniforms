@@ -17,6 +17,7 @@ include = [
 
 [lints.config.required_addons]
 options.ignore = [
+    "crs_base",
     "crs_it_escort",
     "crs_it_fairmile",
     "crs_it_mas",

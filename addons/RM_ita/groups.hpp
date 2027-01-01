@@ -2,7 +2,7 @@ class CfgGroups
 {
 	class West
 	{
-		class RM_Regia_Marina
+		class crs_navy_it
 		{
 			name = "Regia Marina";
 			class Equipaggi
@@ -12,7 +12,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, tenuta di mare";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_nostromo_mare"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -29,7 +29,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, divisa blu";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_nostromo_blu"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -46,7 +46,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, tenuta di mare";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_mare"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
@@ -72,7 +72,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, divisa blu";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_blu"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
@@ -102,7 +102,7 @@ class CfgGroups
 				{
 					name = "Squadra fucilieri";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_sottocapo_sm"; rank = "SERGEANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_mitragliere_sm"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -117,7 +117,7 @@ class CfgGroups
 				{
 					name = "Comando di plotone";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_sm"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_sottocapo_sm"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -128,7 +128,7 @@ class CfgGroups
 				{
 					name = "Squadra guastatori, tenuta coloniale";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_guastatore_sm"; rank = "CORPORAL"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_guastatore_sm"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -143,7 +143,7 @@ class CfgGroups
 				{
 					name = "Pattuglia nuotatori paracadutisti";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_np_sm"; rank = "CORPORAL"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_np_sm"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -158,7 +158,7 @@ class CfgGroups
 				{
 					name = "Squadra da sbarco, divisa blu";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_sbarco_spec"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_sottocapo_sbarco_spec"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -174,7 +174,7 @@ class CfgGroups
 				{
 					name = "Squadra da sbarco, divisa bianca";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_sbarco_bianca_spec"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_sottocapo_sbarco_bianca_spec"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -190,7 +190,7 @@ class CfgGroups
 				{
 					name = "Distaccamento in tenuta coloniale";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_ufficiale_coloniale_spec"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_capo_coloniale_spec"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -203,7 +203,7 @@ class CfgGroups
 				{
 					name = "Guardia in tenuta da cattivo tempo";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_vedetta_cappotto_spec"; rank = "CORPORAL"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_vedetta_cappotto_spec"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -220,7 +220,7 @@ class CfgGroups
 				{
 					name = "Equipaggio SLC";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_slc_pilota_xmas"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_slc_secondo_xmas"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -229,7 +229,7 @@ class CfgGroups
 				{
 					name = "Nuotatori Gamma";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_gamma_xmas"; rank = "CORPORAL"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_gamma_xmas"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -240,7 +240,7 @@ class CfgGroups
 				{
 					name = "Piloti di barchino";
 					side = RM_SIDE_REGIA_MARINA;
-					faction = "RM_Regia_Marina";
+					faction = "crs_navy_it";
 					icon = "\A3\ui_f\data\map\markers\nato\n_inf.paa";
 					class Unit0 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_barchino_ufficiale_xmas"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_REGIA_MARINA; vehicle = "RM_rm_barchino_xmas"; rank = "PRIVATE"; position[] = {2,-2,0};};
@@ -248,7 +248,7 @@ class CfgGroups
 				};
 			};
 		};
-		class RM_Marina_Repubblicana
+		class crs_navy_it_rsi
 		{
 			name = "Marina Nazionale Repubblicana";
 			class Equipaggi
@@ -258,7 +258,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, tenuta di mare";
 					side = RM_SIDE_RSI;
-					faction = "RM_Marina_Repubblicana";
+					faction = "crs_navy_it_rsi";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_RSI; vehicle = "RM_rsi_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_RSI; vehicle = "RM_rsi_nostromo_mare"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -275,7 +275,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, divisa blu";
 					side = RM_SIDE_RSI;
-					faction = "RM_Marina_Repubblicana";
+					faction = "crs_navy_it_rsi";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_RSI; vehicle = "RM_rsi_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_RSI; vehicle = "RM_rsi_nostromo_blu"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -292,7 +292,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, Decima MAS";
 					side = RM_SIDE_RSI;
-					faction = "RM_Marina_Repubblicana";
+					faction = "crs_navy_it_rsi";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_RSI; vehicle = "RM_rsi_comandante_dec"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_RSI; vehicle = "RM_rsi_nostromo_dec"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -309,7 +309,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, tenuta di mare";
 					side = RM_SIDE_RSI;
-					faction = "RM_Marina_Repubblicana";
+					faction = "crs_navy_it_rsi";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_RSI; vehicle = "RM_rsi_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_RSI; vehicle = "RM_rsi_ufficiale_mare"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
@@ -335,7 +335,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, divisa blu";
 					side = RM_SIDE_RSI;
-					faction = "RM_Marina_Repubblicana";
+					faction = "crs_navy_it_rsi";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_RSI; vehicle = "RM_rsi_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_RSI; vehicle = "RM_rsi_ufficiale_blu"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
@@ -362,7 +362,7 @@ class CfgGroups
 	};
 	class Indep
 	{
-		class RM_Marina_Cobelligerante
+		class crs_navy_it_cob
 		{
 			name = "Regia Marina cobelligerante";
 			class Equipaggi
@@ -372,7 +372,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, tenuta di mare";
 					side = RM_SIDE_COBELLIGERENT;
-					faction = "RM_Marina_Cobelligerante";
+					faction = "crs_navy_it_cob";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_nostromo_mare"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -389,7 +389,7 @@ class CfgGroups
 				{
 					name = "Equipaggio MAS, divisa blu";
 					side = RM_SIDE_COBELLIGERENT;
-					faction = "RM_Marina_Cobelligerante";
+					faction = "crs_navy_it_cob";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_nostromo_blu"; rank = "SERGEANT"; position[] = {2,-2,0};};
@@ -406,7 +406,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, tenuta di mare";
 					side = RM_SIDE_COBELLIGERENT;
-					faction = "RM_Marina_Cobelligerante";
+					faction = "crs_navy_it_cob";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_comandante_mare"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_ufficiale_mare"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
@@ -432,7 +432,7 @@ class CfgGroups
 				{
 					name = "Equipaggio motosilurante, divisa blu";
 					side = RM_SIDE_COBELLIGERENT;
-					faction = "RM_Marina_Cobelligerante";
+					faction = "crs_navy_it_cob";
 					icon = "\A3\ui_f\data\map\markers\nato\n_naval.paa";
 					class Unit0 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_comandante_blu"; rank = "LIEUTENANT"; position[] = {0,0,0};};
 					class Unit1 {side = RM_SIDE_COBELLIGERENT; vehicle = "RM_cob_ufficiale_blu"; rank = "LIEUTENANT"; position[] = {2,-2,0};};
