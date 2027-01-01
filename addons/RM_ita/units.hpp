@@ -97,7 +97,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Comandante, divisa blu";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -123,7 +123,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Ufficiale in seconda, divisa blu";
 		uniformClass = "RM_U_officer_blue_stv";
@@ -149,7 +149,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Guardiamarina, divisa blu";
 		uniformClass = "RM_U_officer_blue_gm";
@@ -175,7 +175,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo motorista, divisa blu";
 		uniformClass = "RM_U_officer_blue_capo2";
@@ -201,7 +201,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nostromo, divisa blu";
 		uniformClass = "RM_U_officer_blue_sc2_noc";
@@ -227,7 +227,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo pezzo, divisa blu";
 		uniformClass = "RM_U_officer_blue_sc2_can";
@@ -253,7 +253,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Sergente motorista, divisa blu";
 		uniformClass = "RM_U_officer_blue_sgt_mot";
@@ -279,7 +279,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Timoniere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_noc";
@@ -305,7 +305,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Motorista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_mot";
@@ -331,7 +331,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Cannoniere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_can";
@@ -357,7 +357,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Silurista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_sil";
@@ -383,7 +383,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Radiotelegrafista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_rad";
@@ -409,7 +409,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Infermiere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_inf";
@@ -435,7 +435,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Segnalatore, divisa blu";
 		uniformClass = "RM_U_sailor_blue_com1_seg";
@@ -461,7 +461,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nocchiere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_com1_noc";
@@ -487,7 +487,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Marinaio, divisa blu";
 		uniformClass = "RM_U_sailor_blue";
@@ -513,7 +513,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Comandante, divisa bianca";
 		uniformClass = "RM_U_officer_white_tv";
@@ -539,7 +539,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Ufficiale in seconda, divisa bianca";
 		uniformClass = "RM_U_officer_white_stv";
@@ -565,7 +565,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Guardiamarina, divisa bianca";
 		uniformClass = "RM_U_officer_white_gm";
@@ -591,7 +591,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo motorista, divisa bianca";
 		uniformClass = "RM_U_officer_white_capo2";
@@ -617,7 +617,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Nostromo, divisa bianca";
 		uniformClass = "RM_U_officer_white_sc2_noc";
@@ -643,7 +643,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo pezzo, divisa bianca";
 		uniformClass = "RM_U_officer_white_sc2_can";
@@ -669,7 +669,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Sergente motorista, divisa bianca";
 		uniformClass = "RM_U_officer_white_sgt_mot";
@@ -695,7 +695,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Timoniere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_noc";
@@ -721,7 +721,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Motorista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_mot";
@@ -747,7 +747,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Cannoniere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_can";
@@ -773,7 +773,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Silurista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_sil";
@@ -799,7 +799,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Radiotelegrafista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_rad";
@@ -825,7 +825,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Infermiere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_inf";
@@ -851,7 +851,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Segnalatore, divisa bianca";
 		uniformClass = "RM_U_sailor_white_com1_seg";
@@ -877,7 +877,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Nocchiere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_com1_noc";
@@ -903,7 +903,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Marinaio, divisa bianca";
 		uniformClass = "RM_U_sailor_white";
@@ -929,7 +929,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Comandante, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -955,7 +955,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Ufficiale in seconda, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_stv";
@@ -981,7 +981,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Guardiamarina, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_gm";
@@ -1007,7 +1007,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -1033,7 +1033,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nostromo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -1059,7 +1059,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo pezzo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -1085,7 +1085,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Sergente motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -1111,7 +1111,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Timoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1137,7 +1137,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Motorista, tenuta di mare";
 		uniformClass = "RM_U_overall_grey";
@@ -1163,7 +1163,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Cannoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1189,7 +1189,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Silurista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1215,7 +1215,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Radiotelegrafista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1241,7 +1241,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Infermiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1267,7 +1267,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Segnalatore, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1293,7 +1293,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nocchiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1319,7 +1319,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Marinaio, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -1345,7 +1345,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Comandante, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_tv";
@@ -1371,7 +1371,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Ufficiale in seconda, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_stv";
@@ -1397,7 +1397,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Guardiamarina, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_gm";
@@ -1423,7 +1423,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo motorista, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_capo2";
@@ -1449,7 +1449,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nostromo, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_sc2_noc";
@@ -1475,7 +1475,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo pezzo, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_sc2_can";
@@ -1501,7 +1501,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Sergente motorista, divisa blu";
 		uniformClass = "RM_U_rsi_officer_blue_sgt_mot";
@@ -1527,7 +1527,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Timoniere, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_noc";
@@ -1553,7 +1553,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Motorista, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_mot";
@@ -1579,7 +1579,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Cannoniere, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_can";
@@ -1605,7 +1605,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Silurista, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_sil";
@@ -1631,7 +1631,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Radiotelegrafista, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_rad";
@@ -1657,7 +1657,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Infermiere, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_sc_inf";
@@ -1683,7 +1683,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Segnalatore, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_com1_seg";
@@ -1709,7 +1709,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nocchiere, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue_com1_noc";
@@ -1735,7 +1735,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Marinaio, divisa blu";
 		uniformClass = "RM_U_rsi_sailor_blue";
@@ -1761,7 +1761,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Comandante, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_tv";
@@ -1787,7 +1787,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Ufficiale in seconda, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_stv";
@@ -1813,7 +1813,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Guardiamarina, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_gm";
@@ -1839,7 +1839,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo motorista, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_capo2";
@@ -1865,7 +1865,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Nostromo, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_sc2_noc";
@@ -1891,7 +1891,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo pezzo, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_sc2_can";
@@ -1917,7 +1917,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Sergente motorista, divisa bianca";
 		uniformClass = "RM_U_rsi_officer_white_sgt_mot";
@@ -1943,7 +1943,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Motorista, divisa bianca";
 		uniformClass = "RM_U_rsi_sailor_white_sc_mot";
@@ -1969,7 +1969,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Cannoniere, divisa bianca";
 		uniformClass = "RM_U_rsi_sailor_white_sc_can";
@@ -1995,7 +1995,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Infermiere, divisa bianca";
 		uniformClass = "RM_U_rsi_sailor_white";
@@ -2021,7 +2021,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Marinaio, divisa bianca";
 		uniformClass = "RM_U_rsi_sailor_white";
@@ -2047,7 +2047,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Comandante, tenuta di mare";
 		uniformClass = "RM_U_rsi_officer_blue_tv";
@@ -2073,7 +2073,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Ufficiale in seconda, tenuta di mare";
 		uniformClass = "RM_U_rsi_officer_blue_stv";
@@ -2099,7 +2099,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Guardiamarina, tenuta di mare";
 		uniformClass = "RM_U_rsi_officer_blue_gm";
@@ -2125,7 +2125,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -2151,7 +2151,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nostromo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -2177,7 +2177,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo pezzo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -2203,7 +2203,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Sergente motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -2229,7 +2229,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Timoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2255,7 +2255,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Motorista, tenuta di mare";
 		uniformClass = "RM_U_overall_grey";
@@ -2281,7 +2281,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Cannoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2307,7 +2307,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Silurista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2333,7 +2333,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Radiotelegrafista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2359,7 +2359,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Infermiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2385,7 +2385,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Segnalatore, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2411,7 +2411,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nocchiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2437,7 +2437,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Marinaio, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -2463,7 +2463,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Comandante, Decima MAS";
 		uniformClass = "RM_U_rsi_decima";
@@ -2489,7 +2489,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Ufficiale in seconda, Decima MAS";
 		uniformClass = "RM_U_rsi_decima";
@@ -2515,7 +2515,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Capo motorista, Decima MAS";
 		uniformClass = "RM_U_rsi_decima";
@@ -2541,7 +2541,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Nostromo, Decima MAS";
 		uniformClass = "RM_U_rsi_decima";
@@ -2567,7 +2567,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Timoniere, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2593,7 +2593,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Motorista, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2619,7 +2619,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Cannoniere, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2645,7 +2645,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Silurista, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2671,7 +2671,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Radiotelegrafista, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2697,7 +2697,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Infermiere, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2723,7 +2723,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_RSI;
-		faction = "RM_Marina_Repubblicana";
+		faction = "crs_navy_it_rsi";
 		editorSubcategory = "RM_Sub_Decima";
 		displayName = "Maro, Decima MAS";
 		uniformClass = "RM_U_rsi_decima_sweater";
@@ -2749,7 +2749,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Comandante, divisa blu";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -2775,7 +2775,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Ufficiale in seconda, divisa blu";
 		uniformClass = "RM_U_officer_blue_stv";
@@ -2801,7 +2801,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Guardiamarina, divisa blu";
 		uniformClass = "RM_U_officer_blue_gm";
@@ -2827,7 +2827,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo motorista, divisa blu";
 		uniformClass = "RM_U_officer_blue_capo2";
@@ -2853,7 +2853,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nostromo, divisa blu";
 		uniformClass = "RM_U_officer_blue_sc2_noc";
@@ -2879,7 +2879,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Capo pezzo, divisa blu";
 		uniformClass = "RM_U_officer_blue_sc2_can";
@@ -2905,7 +2905,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Sergente motorista, divisa blu";
 		uniformClass = "RM_U_officer_blue_sgt_mot";
@@ -2931,7 +2931,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Timoniere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_noc";
@@ -2957,7 +2957,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Motorista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_mot";
@@ -2983,7 +2983,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Cannoniere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_can";
@@ -3009,7 +3009,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Silurista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_sil";
@@ -3035,7 +3035,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Radiotelegrafista, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_rad";
@@ -3061,7 +3061,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Infermiere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_sc_inf";
@@ -3087,7 +3087,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Segnalatore, divisa blu";
 		uniformClass = "RM_U_sailor_blue_com1_seg";
@@ -3113,7 +3113,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Nocchiere, divisa blu";
 		uniformClass = "RM_U_sailor_blue_com1_noc";
@@ -3139,7 +3139,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Blu";
 		displayName = "Marinaio, divisa blu";
 		uniformClass = "RM_U_sailor_blue";
@@ -3165,7 +3165,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Comandante, divisa bianca";
 		uniformClass = "RM_U_officer_white_tv";
@@ -3191,7 +3191,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Ufficiale in seconda, divisa bianca";
 		uniformClass = "RM_U_officer_white_stv";
@@ -3217,7 +3217,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Guardiamarina, divisa bianca";
 		uniformClass = "RM_U_officer_white_gm";
@@ -3243,7 +3243,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo motorista, divisa bianca";
 		uniformClass = "RM_U_officer_white_capo2";
@@ -3269,7 +3269,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Nostromo, divisa bianca";
 		uniformClass = "RM_U_officer_white_sc2_noc";
@@ -3295,7 +3295,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Capo pezzo, divisa bianca";
 		uniformClass = "RM_U_officer_white_sc2_can";
@@ -3321,7 +3321,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Sergente motorista, divisa bianca";
 		uniformClass = "RM_U_officer_white_sgt_mot";
@@ -3347,7 +3347,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Timoniere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_noc";
@@ -3373,7 +3373,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Motorista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_mot";
@@ -3399,7 +3399,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Cannoniere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_can";
@@ -3425,7 +3425,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Silurista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_sil";
@@ -3451,7 +3451,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Radiotelegrafista, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_rad";
@@ -3477,7 +3477,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Infermiere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_sc_inf";
@@ -3503,7 +3503,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Segnalatore, divisa bianca";
 		uniformClass = "RM_U_sailor_white_com1_seg";
@@ -3529,7 +3529,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Nocchiere, divisa bianca";
 		uniformClass = "RM_U_sailor_white_com1_noc";
@@ -3555,7 +3555,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Bianca";
 		displayName = "Marinaio, divisa bianca";
 		uniformClass = "RM_U_sailor_white";
@@ -3581,7 +3581,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Comandante, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -3607,7 +3607,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Ufficiale in seconda, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_stv";
@@ -3633,7 +3633,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Guardiamarina, tenuta di mare";
 		uniformClass = "RM_U_officer_blue_gm";
@@ -3659,7 +3659,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -3685,7 +3685,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nostromo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -3711,7 +3711,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Capo pezzo, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -3737,7 +3737,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Sergente motorista, tenuta di mare";
 		uniformClass = "RM_U_fatigue";
@@ -3763,7 +3763,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Timoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3789,7 +3789,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Motorista, tenuta di mare";
 		uniformClass = "RM_U_overall_grey";
@@ -3815,7 +3815,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Cannoniere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3841,7 +3841,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Silurista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3867,7 +3867,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Radiotelegrafista, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3893,7 +3893,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Infermiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3919,7 +3919,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Segnalatore, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3945,7 +3945,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Nocchiere, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3971,7 +3971,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_COBELLIGERENT;
-		faction = "RM_Marina_Cobelligerante";
+		faction = "crs_navy_it_cob";
 		editorSubcategory = "RM_Sub_Mare";
 		displayName = "Marinaio, tenuta di mare";
 		uniformClass = "RM_U_fatigue_grey";
@@ -3997,7 +3997,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Capitano di corvetta, San Marco";
 		uniformClass = "RM_U_sm_officer_gv_cc";
@@ -4023,7 +4023,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Tenente di vascello, San Marco";
 		uniformClass = "RM_U_sm_officer_gv_tv";
@@ -4049,7 +4049,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Sottocapo, San Marco";
 		uniformClass = "RM_U_sm_blouse_gv_sc";
@@ -4075,7 +4075,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Maro fuciliere, San Marco";
 		uniformClass = "RM_U_sm_blouse_gv";
@@ -4101,7 +4101,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Maro infermiere, San Marco";
 		uniformClass = "RM_U_sm_blouse_gv";
@@ -4127,7 +4127,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Tenente di vascello, sahariana, San Marco";
 		uniformClass = "RM_U_sm_sahariana_tv";
@@ -4153,7 +4153,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Maro guastatore, tenuta coloniale, San Marco";
 		uniformClass = "RM_U_sm_blouse_khaki";
@@ -4179,7 +4179,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Tenente di vascello, compagnia da sbarco, tenute speciali";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -4205,7 +4205,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Infermiere, compagnia da sbarco, tenute speciali";
 		uniformClass = "RM_U_sbarco_blue";
@@ -4231,7 +4231,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Tenente di vascello, compagnia da sbarco in bianco, tenute speciali";
 		uniformClass = "RM_U_officer_white_tv";
@@ -4257,7 +4257,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Sottocapo, compagnia da sbarco in bianco, tenute speciali";
 		uniformClass = "RM_U_sbarco_white";
@@ -4283,7 +4283,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Infermiere, compagnia da sbarco in bianco, tenute speciali";
 		uniformClass = "RM_U_sbarco_white";
@@ -4309,7 +4309,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Maro mitragliere, San Marco";
 		uniformClass = "RM_U_sm_blouse_gv";
@@ -4335,7 +4335,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Mitragliere, compagnia da sbarco, tenute speciali";
 		uniformClass = "RM_U_sbarco_blue";
@@ -4361,7 +4361,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Mitragliere, compagnia da sbarco in bianco, tenute speciali";
 		uniformClass = "RM_U_sbarco_white";
@@ -4387,7 +4387,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Sottocapo, compagnia da sbarco, tenute speciali";
 		uniformClass = "RM_U_sbarco_blue_sc";
@@ -4413,7 +4413,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Marinaio, compagnia da sbarco, tenute speciali";
 		uniformClass = "RM_U_sbarco_blue";
@@ -4439,7 +4439,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Marinaio, compagnia da sbarco in bianco, tenute speciali";
 		uniformClass = "RM_U_sbarco_white";
@@ -4465,7 +4465,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Marinaio, tenuta estiva bianca con cappello di tela, tenute speciali";
 		uniformClass = "RM_U_sailor_white";
@@ -4491,7 +4491,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Tenente di vascello, divisa coloniale, tenute speciali";
 		uniformClass = "RM_U_col_sahariana_tv";
@@ -4517,7 +4517,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Capo, divisa coloniale, tenute speciali";
 		uniformClass = "RM_U_col_sahariana_capo";
@@ -4543,7 +4543,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Vedetta in cappotto impermeabile, tenute speciali";
 		uniformClass = "RM_U_cappotto";
@@ -4569,7 +4569,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Marinaio in farsetto di lana, tenute speciali";
 		uniformClass = "RM_U_maglione";
@@ -4595,7 +4595,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_Speciali";
 		displayName = "Vedetta in cerata, tenute speciali";
 		uniformClass = "RM_U_cerata";
@@ -4621,7 +4621,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Maro fuciliere, tenuta coloniale, San Marco";
 		uniformClass = "RM_U_sm_blouse_khaki";
@@ -4647,7 +4647,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_SanMarco";
 		displayName = "Nuotatore paracadutista, San Marco";
 		uniformClass = "JMSSA_ita_m41_clean_F_CombatUniform";
@@ -4673,7 +4673,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Operatore SLC, ufficiale pilota, X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_slc";
@@ -4699,7 +4699,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Operatore SLC, secondo, X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_slc";
@@ -4725,7 +4725,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Operatore SLC, ufficiale pilota (moschetto), X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_slc";
@@ -4751,7 +4751,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Operatore SLC, secondo (moschetto), X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_slc";
@@ -4777,7 +4777,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Nuotatore Gamma, X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_gamma_fins";
@@ -4803,7 +4803,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Nuotatore Gamma (moschetto), X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_gamma_fins";
@@ -4829,7 +4829,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Nuotatore Gamma, a terra, X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_gamma";
@@ -4855,7 +4855,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Nuotatore Gamma, a terra (moschetto), X Flottiglia MAS";
 		uniformClass = "RM_U_belloni_gamma";
@@ -4881,7 +4881,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Pilota di barchino, ufficiale, X Flottiglia MAS";
 		uniformClass = "RM_U_overall_grey";
@@ -4907,7 +4907,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Pilota di barchino, X Flottiglia MAS";
 		uniformClass = "RM_U_overall_grey";
@@ -4933,7 +4933,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Tenente di vascello, divisa blu, X Flottiglia MAS";
 		uniformClass = "RM_U_officer_blue_tv";
@@ -4959,7 +4959,7 @@
 		scopeCurator = 2;
 		scopeArsenal = 1;
 		side = RM_SIDE_REGIA_MARINA;
-		faction = "RM_Regia_Marina";
+		faction = "crs_navy_it";
 		editorSubcategory = "RM_Sub_XMAS";
 		displayName = "Ufficiale medico, divisa blu, X Flottiglia MAS";
 		uniformClass = "RM_U_officer_blue_tv";
